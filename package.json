@@ -1,0 +1,5 @@
+{
+  "name": "true-product",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}
